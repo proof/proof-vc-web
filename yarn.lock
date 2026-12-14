@@ -158,10 +158,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@proof.com/proof-vc-common@npm:^0.7.0":
-  version: 0.7.1
-  resolution: "@proof.com/proof-vc-common@npm:0.7.1"
-  checksum: 10c0/edc6c55c9b07d86f39ff44f25a27123e86c962e2b62b6af6904b811f287956878314c35ce9baf55859b3d5c908543aaba2c73228e285bb3603ef2ba120dfc4fd
+"@proof.com/proof-vc-common@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "@proof.com/proof-vc-common@npm:0.8.0"
+  checksum: 10c0/82202e7f853fa26b53ba0e37e486dc35f992b485cc0c560a09a61b5e3d738ed63f98a9509ad659609211b4d613a56ed5f13d32ef20053821a08bad3361ba07d7
   languageName: node
   linkType: hard
 
@@ -169,7 +169,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@proof.com/proof-vc-web@workspace:."
   dependencies:
-    "@proof.com/proof-vc-common": "npm:^0.7.0"
+    "@proof.com/proof-vc-common": "npm:^0.8.0"
     "@types/react": "npm:^19.2.15"
     eslint: "npm:^10.4.0"
     eslint-plugin-unused-imports: "npm:^4.4.1"
