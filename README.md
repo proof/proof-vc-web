@@ -155,6 +155,7 @@ Verify `vp_token` as in the [Quickstart](#quickstart).
 | -------------------------------------------------------------- | --------------------------------------------------- | ------------------------- |
 | `urn:proof:params:scope:verifiable-credentials:basic`          | `given_name`, `family_name`, `age_equal_or_over.18` | `proof_id_default`        |
 | `urn:proof:params:scope:verifiable-credentials:nationality:us` | `age_equal_or_over.18`, `is_national.us`            | `proof_id_nationality_us` |
+| `urn:proof:params:scope:verifiable-credentials:organization`   | `organization.legal_name`, `organization.id`        | `proof_organization`      |
 
 ### Pre-fill the email
 
